@@ -7,6 +7,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TaskTypes", "ConsoleApp1\Ta
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GarbageCollection", "GarbageCollection\GarbageCollection.csproj", "{E32F4DAF-D0DD-4A1E-97EB-3C3BCA604FFE}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "StringProject", "StringProject\StringProject.csproj", "{4EB5DC6E-B0A8-4C33-AF60-2A1277050B34}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -21,6 +23,10 @@ Global
 		{E32F4DAF-D0DD-4A1E-97EB-3C3BCA604FFE}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{E32F4DAF-D0DD-4A1E-97EB-3C3BCA604FFE}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{E32F4DAF-D0DD-4A1E-97EB-3C3BCA604FFE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4EB5DC6E-B0A8-4C33-AF60-2A1277050B34}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4EB5DC6E-B0A8-4C33-AF60-2A1277050B34}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4EB5DC6E-B0A8-4C33-AF60-2A1277050B34}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4EB5DC6E-B0A8-4C33-AF60-2A1277050B34}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
